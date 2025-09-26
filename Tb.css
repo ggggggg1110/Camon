@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff0f5, #ffe6e6);
+  font-family: "Dancing Script", cursive;
+}
+
+/* Tờ giấy thư */
+.letter {
+  width: 400px;
+  height: 220px;
+  background: #fffdf5;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  padding: 30px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 1s ease;
+  position: relative;
+}
+
+/* Khi mở rộng */
+.letter.open {
+  width: 650px;
+  height: auto;       /* 👈 để tự động theo nội dung */
+  min-height: 520px;  /* 👈 đảm bảo vẫn đủ cao */
+  padding-bottom: 40px; /* thêm khoảng trống cuối */
+}
+
+/* Nội dung */
+.content {
+  opacity: 0;
+  transition: opacity 2s ease;
+  text-align: left;
+  word-spacing: normal;
+}
+
+.letter.open .content {
+  opacity: 1;
+}
+
+.content h2 {
+  margin-top: 0;
+  text-align: center;
+  font-size: 32px;
+  font-family: "Great Vibes", cursive;
+  color: #a80000;
+}
+
+.content p {
+  font-size: 20px;
+  line-height: 1.8;
+  margin: 15px 0;
+  text-indent: 40px;
+}
+
+.signature {
+  margin-top: 25px;
+  text-align: right;
+  font-style: italic;
+  font-size: 22px;
+  color: #444;
+}
+
+.hint {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  font-size: 14px;
+  color: #999;
+  font-style: italic;
+}
